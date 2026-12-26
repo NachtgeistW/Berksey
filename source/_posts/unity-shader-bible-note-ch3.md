@@ -84,7 +84,7 @@ Shader "Unlit/USB_simple_color"
 ```
 
 着色器的整体格式：
-![](Pasted%20image%2020251031142425.png)
+![](/unity-shader-bible-note/Pasted%20image%2020251031142425.png)
 
 第一行所代表的是着色器在检查器中的路径（InspectorPath）与着色器的名字（shaderName）。接着是属性（Properties）语义块，包括了纹理、向量、颜色等多种不同类型的属性。再下一个语义块是子着色器（SubShader），最后是可选的回退（Fallback）。
 
@@ -174,7 +174,7 @@ PropertyName ("display name", type) = defaultValue.
 - **类型（"type"）** 代表属性的类型（例如Color、Vector、2D等）
 - **默认值（"defaultValue"）** 指的是该变量的默认值（例如我们可以给一个颜色属性设置白色(1,1,1,1)为默认值）。
 
-![](Pasted%20image%2020251103181412.png)
+![](/unity-shader-bible-note/Pasted%20image%2020251103181412.png)
 
 注意 shader 代码行的末尾**不需要分号**。
 之前创建的 shader 里，property 就是
@@ -317,7 +317,7 @@ Shader "InspectorPath/shaderName"
 
 我们可以在运行时不更换材质的前提下，通过为着色器选择不同的状态来得到不同的效果。我们通常将这些绘制器与两种着色器变体一起使用（ `#pragma multi_compile` 与 `#pragma shader_feature`）
 
-![](Pasted%20image%2020251103190829.png)
+![](/unity-shader-bible-note/Pasted%20image%2020251103190829.png)
 
 ## 3.0.8 | MPD Toggle
 

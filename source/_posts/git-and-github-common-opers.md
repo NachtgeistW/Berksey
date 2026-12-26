@@ -39,7 +39,7 @@ git reset --hard origin/<branch_name>
 
 `git clean -f`
 
-直白点就是把本地乱七八糟的更改全都扬了。比较适合多了很多乱七八糟文件的情况，比如 OneDrive 同步被搞炸的时候：[![git clean 示例](image/2020-06-17_19-56-58.png)](image/2020-06-17_19-56-58.png)
+直白点就是把本地乱七八糟的更改全都扬了。比较适合多了很多乱七八糟文件的情况，比如 OneDrive 同步被搞炸的时候：[![git clean 示例](/images/git-and-github-common-opers/2020-06-17_19-56-58.png)](/images/git-and-github-common-opers/2020-06-17_19-56-58.png)
 
 有时需要加上 `-d`，把目录下所有未同步的更改全删了。
 
