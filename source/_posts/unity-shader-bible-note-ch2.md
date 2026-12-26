@@ -29,7 +29,7 @@ Unity 有三种与着色器有关的文件类型。第一种是扩展名直接�
 - “.cginc ”与“.shader ”程序中的 CGPROGRAM 关联
 - “.hlsl ”与“.shadergraph ”程序中的 HLSLPROGRAM 关联
 
-![Fig. 2.0.1a. Unity中不同shader的图标](Pasted%20image%2020251023132018.png)
+![Fig. 2.0.1a. Unity中不同shader的图标](/unity-shader-bible-note/Pasted%20image%2020251023132018.png)
 
 ## 2.0.2 | 编程语言介绍
 
@@ -62,7 +62,7 @@ Unity 中除 shader graph 和计算着色器外的所有着色器都是用一�
 - 计算着色器（Compute Shader）
 - 光线追踪着色器（Ray Tracing Shader）
 
-![Fig. 2.0.3a. 资产 / 创建 / 着色器 路径](Pasted%20image%2020251030181930.png)
+![Fig. 2.0.3a. 资产 / 创建 / 着色器 路径](/unity-shader-bible-note/Pasted%20image%2020251030181930.png)
 
 可用的着色器可能会根据创建项目时使用的 Unity 版本而有所不同。另一个可能影响列表中着色器数量的是 Shader Graph。除此之外，如果项目使用了通用渲染管线（Universal RP）或高清渲染管线（High Definition RP），可能包含 Shader Graph 包，也会增加可创建着色器的数量。
 
