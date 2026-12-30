@@ -112,6 +112,8 @@ LLM的世道变化得有些太快。今年开年的Claude Opus 4.6第一次让AI
 
 本来想学DeepSeek的刘胜与选一首今年的术力口歌或者音游曲作为今年的年度歌曲的，但是一万年没听中术今年的日术都是什么牛鬼蛇神推到的大部分都是靠动画火的，音游曲里又没有很喜欢的（什么，第九章？Debug的时候完全听吐了现在根本不想听），挑了很久最后决定使用这首歌（不是术）：
 
-r-906 - ハルシネイション
+<iframe title="ハルシネイション - 水槽 / r-906（网易云音乐）" src="https://music.163.com/outchain/player?type=2&amp;id=3445487434&amp;auto=0&amp;height=66" width="330" height="86" style="max-width: 100%; border: 0;" loading="lazy"></iframe>
+
+[在网易云音乐打开《ハルシネイション》](https://music.163.com/song?id=3445487434)
 
 2026，再见！再见！明年又会有什么奇遇在等着我们呢！
