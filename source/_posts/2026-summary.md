@@ -114,6 +114,4 @@ LLM 的世道变化得有些太快。今年开年的 Claude Opus 4.6 第一次�
 
 <iframe title="ハルシネイション - 水槽 / r-906（网易云音乐）" src="https://music.163.com/outchain/player?type=2&amp;id=3445487434&amp;auto=0&amp;height=66" width="330" height="86" style="max-width: 100%; border: 0;" loading="lazy"></iframe>
 
-[在网易云音乐打开《ハルシネイション》](https://music.163.com/song?id=3445487434)
-
 2026，再见！再见！明年又会有什么奇遇在等着我们呢！
